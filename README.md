@@ -100,5 +100,5 @@ This project helped in understanding:
     7. UI/UX design principles
 
 # Author
-Dishari Paul
+Dishari Paul, 
 B.Tech CSE Student
