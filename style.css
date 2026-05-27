@@ -1,0 +1,111 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0b1220, #14213d, #1f3c88);
+    background-size: 200%  200% 200%;
+    animation: bgMove 8s infinite alternate;
+    color:white;
+}
+@keyframes bgMove{
+  from{background-position:0%;}
+  to{background-position:100%;}
+}
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 10%;
+}
+.hero-left{
+    max-width:500px;
+}
+.hero-left h1{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+.hero-left a{
+    text-decoration: none;
+    color: white;
+}
+.hero-left a:visited{text-decoration: none;}
+.tagline{
+    font-size:1.3rem;
+    color:#c7d2ff;
+    margin-bottom:15px;
+}
+.desc{
+    line-height:1.6;
+    margin-bottom:30px;
+}
+.hero-buttons{
+    display:flex;
+    gap:15px;
+}
+.primary{
+    background:#4f7cff;
+    color:white;
+    border:none;
+    padding:12px 26px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:1rem;
+    transition: all 0.2s ease;
+}
+.primary:hover{
+    background: #072b96;
+    transform: scale(1.05);
+}
+.secondary{
+    background:transparent;
+    color:white;
+    border:1px solid white;
+    padding:12px 26px;
+    border-radius:8px;
+    cursor:pointer;
+    transition: all 0.2s ease;
+}
+.secondary:hover{
+    background-color: white;
+    font-weight: 600;
+    color: #0f1b3d;
+    transform: scale(1.05);
+}
+.hero-right{
+    width:480px;
+}
+.image-card{
+    background:rgba(7, 96, 163, 0.519);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:18px;
+    padding:20px;
+    box-shadow:0 0 40px rgba(0,0,0,0.4);
+    transition: all 0.5s ease;
+}
+.image-card:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+    background:rgba(97, 181, 245, 0.689);
+    border: #0f1b3d dashed 3px;
+}
+.image-card img{
+    width:100%;
+    border-radius:12px;
+}
+
+
+
+
+
+
+
+@media(max-width:900px){
+  .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+  .hero-right{
+        margin-top:40px;
+    }
+}
+

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labelo - Webcam</title>
+    <link rel="stylesheet" href="./stylev2.css">
+</head>
+<body>
+    <!-- Topbar -->
+    <div class="topbar">
+        <h2>Labelo <span id="des">Webcam</span></h2>
+        <button id="backBtn">Back</button>
+    </div>
+    <!-- Main container -->
+    <div class="container">
+        <h1>Capture from Your Webcam</h1>
+        <p>Capture an image and use it for annotation.</p>
+        <!-- Camera box -->
+        <div class="camera-box">
+            <video id="video" autoplay playsinline></video>
+            <canvas id="canvas"></canvas>
+        </div>
+        <!-- Action buttons -->
+        <div class="actions">
+            <button id="openCam">Open Camera</button>
+            <button id="captureBtn">Capture</button>
+            <button id="retakeBtn">Retake</button>
+        </div>
+    </div>
+
+    <script src="./script_2.js"></script>
+</body>
+</html>

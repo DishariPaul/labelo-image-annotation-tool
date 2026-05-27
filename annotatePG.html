@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./stylev1.css">
+    <title>Labelo - Annotation Workspace</title>
+</head>
+<body>
+    <div class="topbar">
+        <h2>Labelo</h2>
+        <div class="topbtn">
+            <button id="guideBtn">Guide</button>
+            <button id="backBtn">Back</button>
+            <button id="exportBtn">Export JSON</button>
+            <button id="clearBtn">Clear</button>
+        </div>
+    </div>
+    <div class="workspace">
+        <!-- CANVAS -->
+         <div id="guideModal" class="modal">   <!--this is for the background overlay, i.e., covers the whole screen-->
+            <div class="modal-box">  <!--the pop-up card-->
+                <span class="close-modal">&times;</span>   <!-- "&times;" = x , it is a clickable close button-->
+                <h2>How to Use Labelo</h2>
+                <ol>
+                    <li>Upload an image</li>
+                    <li>Enter a label name</li>
+                    <li>Draw a box around the object</li>
+                    <li>Press Enter to save label</li>
+                    <li>Click label to highlight box</li>
+                    <li>Double click label to rename</li>
+                    <li>Click ✕ to remove label + box <br> (or) Press Delete to remove selected box</li>
+                    <li>Export JSON when done</li>
+                </ol>
+            <button id="closeGuide">Got it</button>
+            </div>
+        </div>
+        <div class="canvas-area" id="area">
+            <input type="file" id="imageUpload" hidden>
+            <button id="uploadBtn">Upload Image</button>
+            <canvas id="canvas"></canvas>
+        </div>
+        <!-- LABEL SIDEBAR -->
+        <div class="labels">
+            <input
+                type="text"
+                id="labelInput"
+                placeholder="Label name"
+            >
+            <div class="label-list"></div>
+        </div>
+    </div>
+
+    <script src="./script_3.js"></script>
+
+</body>
+</html>
+
